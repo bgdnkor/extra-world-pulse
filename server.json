@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/extra-world-pulse",
+  "title": "Extra World Pulse \u2014 $0.004 x402 Token Verdict, SEC EDGAR & Live Macro Data",
+  "description": "$0.004 USDC x402 live Token Verdict (DexScreener), SEC EDGAR, ECB FX, IP intel & weather.",
+  "version": "1.1.0",
+  "websiteUrl": "https://extra-world-pulse.extra-toolforge-4fba.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extra-world-pulse.extra-toolforge-4fba.workers.dev/mcp"
+    }
+  ]
+}
